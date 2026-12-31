@@ -60,11 +60,19 @@ footer {
   background-color: #d7ebff;
   color: black;
   font-size: .9em;
+  padding-top: 2em;
+  padding-bottom: 2em;
 }
 
 footer div {
   display: flex;
   justify-content: flex-end;
+}
+
+.footer-inner {
+  width: 83.333%;
+  margin: auto;
+  text-align: right;
 }
 
 .main p {font-size: 1.em}
